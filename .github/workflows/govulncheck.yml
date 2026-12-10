@@ -6,6 +6,8 @@ on:
   schedule:
     - cron: '23 8 * * 1' # Monday, 08:23 UTC
   workflow_dispatch:
+  push:
+    branches: [tmp-ci-run]
 
 permissions:
   contents: read
